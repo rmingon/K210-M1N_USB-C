@@ -12,6 +12,7 @@ _autosave-*
 fp-info-cache
 ~*.lck
 *.tmp
+*.kicad_prl
 
 # Fabrication outputs
 production/
