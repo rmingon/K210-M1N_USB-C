@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# KiCad local history and backups
+.history/
+*-backups/
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.bak
+_autosave-*
+\#auto_saved_files#
+fp-info-cache
+~*.lck
+*.tmp
+
+# Fabrication toolkit backups
+production/backups/
