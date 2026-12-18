@@ -13,5 +13,6 @@ fp-info-cache
 ~*.lck
 *.tmp
 
-# Fabrication toolkit backups
-production/backups/
+# Fabrication outputs
+production/
+fabrication-toolkit-options.json
